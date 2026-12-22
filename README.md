@@ -19,7 +19,7 @@ My name is Piero Irlanda and I'm an Electrical Engineering major at the Universi
 </p>
 
 ## Projects
-Coming soon!
+- [Vehicle Telemetry Pipeline](https://github.com/pieroirlanda/vehicle-telemetry): serverless AWS pipeline with a 915 MHz RF link model
 
 <!-- Add projects like this:
 - [Project Name](https://github.com/pieroirlanda/repo-name): one-line description
