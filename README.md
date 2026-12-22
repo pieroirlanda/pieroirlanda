@@ -10,12 +10,6 @@
 ---
 My name is Piero Irlanda and I'm an Electrical Engineering major at the University of Central Florida. I'm especially interested in RF and microwave engineering for aerospace and defense. Feel free to reach out!
 
-## Projects
-Coming soon!
-
-<!-- Add projects like this:
-- [Project Name](https://github.com/pieroirlanda/repo-name): one-line description
--->
 
 <p align="center">
   <picture>
@@ -23,3 +17,10 @@ Coming soon!
     <img src="ucf-light.png" alt="University of Central Florida logo" width="550">
   </picture>
 </p>
+
+## Projects
+Coming soon!
+
+<!-- Add projects like this:
+- [Project Name](https://github.com/pieroirlanda/repo-name): one-line description
+-->
